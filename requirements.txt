@@ -2,7 +2,7 @@
 pandas """Đọc xử lý và làm sạch dữ liệu"""
 numpy """ Tính toán số học """
 openpyxl """Đọc và ghi Excel"""
-xlrd  """Đọc Excel định dạng .xls """
+xlrd  """Đọc Excel định dạng.xls """
 matplotlib """ 	Vẽ biểu đồ """
 seaborn """Phân tích và trực quan hóa dữ liệu """
 plotly """Biểu đồ tương tác """
