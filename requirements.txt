@@ -1,15 +1,15 @@
 
-pandas """Đọc xử lý và làm sạch dữ liệu"""
-numpy """ Tính toán số học """
-openpyxl """Đọc và ghi Excel"""
-xlrd  """Đọc Excel định dạng.xls """
-matplotlib """ 	Vẽ biểu đồ """
-seaborn """Phân tích và trực quan hóa dữ liệu """
-plotly """Biểu đồ tương tác """
-streamlit """Xây dựng Dashboard """
-sqlalchemy """Kết nối database"""
-psycopg2-binary """Kết nối PostgreSQL"""
-pyodbc """Kết nối SQL Server """
-requests """	Lấy dữ liệu từ API"""
-jupyter """ Môi trường học Python"""
-scikit-learn """Machine Learning cơ bản"""
+pandas 
+numpy 
+openpyxl 
+xlrd 
+matplotlib 
+seaborn 
+plotly 
+streamlit
+sqlalchemy
+psycopg2-binary
+pyodbc
+requests
+jupyter 
+scikit-learn
